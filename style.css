@@ -1,0 +1,60 @@
+* {
+    margin: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: green;
+}
+
+#layout {
+    display: grid;
+    grid-template-rows: repeat(4, 1fr);
+    grid-template-columns: repeat(4, 1fr);
+    justify-content: center;
+    align-items: center;
+    height: fit-content;
+    width: fit-content;
+    background-color: greenyellow;
+}
+
+.hole {
+    height: 100px;
+    width: 100px;
+    background-color: black;
+    border-radius: 100%;
+    margin: 2rem;
+}
+
+.mole {
+    background-image: url(mole.webp);
+    background-size: cover;
+    background-position: center;
+}
+
+.score {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    color: white;
+}
+
+h4 {
+    justify-self: flex-start;
+}
+
+#rules {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    position: absolute;
+    top: 20px;
+    left: 10px;
+    color: white;
+}
